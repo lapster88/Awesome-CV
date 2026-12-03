@@ -1,4 +1,5 @@
 #!/bin/bash
 cd "$(dirname "$0")"
 xelatex tpm_resume.tex
-cp tpm_resume.pdf ~/Documents
+xelatex tpm_coverletter.tex
+cp tpm_resume.pdf tpm_coverletter.pdf ~/Documents

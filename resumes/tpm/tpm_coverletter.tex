@@ -1,0 +1,97 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+%
+% This template has been downloaded from:
+% https://github.com/posquit0/Awesome-CV
+%
+% Author:
+% Claud D. Park <posquit0.bj@gmail.com>
+% http://www.posquit0.com
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, letterpaper]{awesome-cv}
+
+% Wider side margins than the resume for comfortable line length
+\geometry{left=2.2cm, top=.8cm, right=2.2cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Match the resume's highlight color
+\colorlet{awesome}{awesome-darknight}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% Use regular instead of light weight for body text, for readability
+\renewcommand*{\bodyfontlight}{\sourcesanspro}
+
+% Letter body in the main text color rather than gray
+\renewcommand*{\lettertextstyle}{\fontsize{10pt}{1.4em}\bodyfontlight\upshape\color{text}}
+
+% Avoid hyphenating names in the letter body
+\hyphenation{Talbott TrellisWare Anduril}
+
+% Plain "Re:" line instead of an underlined title
+\renewcommand*{\lettertitlestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Matthew}{Lappin}
+\position{Technical Program Manager}
+\address{Seattle, WA}
+
+\mobile{443-974-1220}
+\email{mlappin811@gmail.com}
+\linkedin{matt-lappin}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Altius Hiring Team}
+  {Anduril Industries\\Costa Mesa, CA}
+\letterdate{\today}
+\lettertitle{Re: Staff Technical Program Manager, Altius}
+\letteropening{Dear Altius Hiring Team,}
+\letterclosing{Sincerely,}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[C]
+
+\makelettertitle
+
+\begin{cvletter}
+
+I'm applying for the Staff Technical Program Manager role on the Altius team. \mbox{Sean Talbott}, Head of Products for Altius 700, and I worked together as product managers at TrellisWare, and when he reached out to me about this role, its focus on integrating hardware and software immediately stood out as a great fit for my experience. I've already worked alongside members of the Altius team while supporting the integration of TrellisWare radios, and I'm excited for the opportunity to join them.
+
+For more than ten years, I've worked where tactical hardware and software meet. At Iris Technology, I started in software and systems engineering, then led new product introduction for tactical power accessories, ran MIL-STD-810 and MIL-STD-461 qualification testing under an AS9100D quality system, and supported NATO and USAF forces at BoldQuest coalition test events. At TrellisWare, I own the user-facing systems for a tactical radio product line: the physical radio interfaces, the embedded APIs, and the companion applications. I've taken twelve hardware accessories through supplier management, qualification, and production handoff, and helped integrate our radios onto partner UAS platforms.
+
+My recent title has been product manager, but much of the job has been program execution: building and owning schedules, sequencing dependencies across firmware, application, and test teams, and keeping leadership informed of risk. At Iris, I also served as acting program manager on three programs exceeding \$500k.
+
+The common thread in all of my experience is that good integration is critical. Most of the hardest problems I've worked on sat in the seams between firmware, applications, hardware, and test, and the best fix I've found is to get them on the table early and get the right people in the room. Supporting exercises with 2nd Ranger Battalion put that work in context: our radio was just one piece of a complex system of systems the Rangers relied on to accomplish their mission, and it only mattered if it worked with everything else.
+
+Recently, I got a firsthand look at Anduril's culture while supporting Army Soldier Borne Mission Command test events alongside members of your Lattice software and warfighter systems teams. They brought a sense of ownership and urgency to the field that's exactly what I'm looking for. Thank you for your consideration, and I look forward to talking with you.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}
